@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – Mono Clicker</title>
+<meta name="description" content="Mono Clicker – Automate mouse clicks, local and offline.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header><img src="../assets/mono-clicker.png" alt="" width="40" height="40"><a class="name" href="index.html">Mono <span>Clicker</span></a><nav><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a><a href="../datenschutz.html" hreflang="de" lang="de">Deutsch</a></nav></header>
+<main>
+<h1>Privacy Policy – Mono Clicker (Microsoft Store Edition)</h1>
+<p>Effective: 13 December 2026 · applies to Mono Clicker from the Microsoft Store</p>
+<h2>Summary</h2>
+<p>Mono Clicker runs entirely on your PC. The app collects no personal data, sends no data to us or any third party, contains no advertising, analytics or tracking services and makes no network connections. No account is required.</p>
+<h2>What is stored locally</h2>
+<p>All files are kept in the app's private data folder that Windows creates for Store apps (<code>%LOCALAPPDATA%\Packages\&lt;package name&gt;\LocalState</code>):</p>
+<table><tr><th>File</th><th>Content</th><th>When</th></tr><tr><td><code>app-Clicker.json</code></td><td>Your settings: click interval, mouse button, click type, repeat, fixed click position (screen coordinates), hotkey, hold to start, language, theme, animations, sound, window size and position</td><td>when you change settings and on exit</td></tr><tr><td><code>clicker-recording.mcr</code></td><td>only if you start a mouse recording yourself: mouse movement, mouse buttons and wheel with screen coordinates and timing</td><td>when a recording ends</td></tr></table>
+<p><strong>No keystrokes</strong> are stored or recorded. The files never leave your PC.</p>
+<h2>Global keyboard and mouse hooks</h2>
+<p>So that your start/stop hotkey also works while another program is in the foreground, Mono Clicker uses the Windows low-level keyboard and mouse hook interfaces:</p>
+<ul><li>The app only checks whether the key, key combination or mouse button you assigned is pressed or released. No other input is stored, logged or transmitted.</li><li>Every input is passed on unchanged to Windows and other programs; the key is not swallowed.</li><li>The mouse hook for hotkeys is only active if you assign a mouse button as hotkey.</li></ul>
+<h2>Mouse recording and playback</h2>
+<ul><li>A recording starts only when you explicitly choose “Record mouse actions” in the “Record &amp; playback” menu. The app shows the recording state while it runs.</li><li>Only mouse events outside the Mono Clicker window are recorded, never the keyboard.</li><li>Recording ends with your hotkey or “Stop”, at the latest after one hour or 200,000 events.</li><li>Deleting: a new recording replaces the previous one. You can delete all data (settings and recording) in Windows Settings › Apps › Installed apps › Mono Clicker › Advanced options › “Reset”, or by uninstalling the app.</li></ul>
+<h2>Network</h2>
+<p>The Microsoft Store Edition contains no network or update code and makes no internet connections. Updates are delivered exclusively through the Microsoft Store; Microsoft's privacy terms apply to Store downloads and updates.</p>
+<h2>Further points</h2>
+<ul><li><strong>Clipboard:</strong> only when you use copy, cut or paste in a number field yourself.</li><li><strong>Start with Windows:</strong> off by default. It is turned on only with the “Start with Windows” switch; Windows manages the decision (Settings › Apps › Startup). When started automatically, the app only opens its window and never clicks.</li><li><strong>Accessibility:</strong> controls are described to screen readers via Windows UI Automation; nothing is stored or sent.</li><li><strong>No sharing with third parties, no sale of data, no profiling.</strong></li><li><strong>Children:</strong> the app is not directed at children and collects no personal data from anyone.</li></ul>
+<h2>Your rights</h2>
+<p>As we receive no personal data, we cannot provide, correct or delete any data about you. All data stays on your device under your control (see “Deleting”).</p>
+<h2>Contact</h2>
+<p>Publisher: <strong>Monoo</strong> (publisher of Mono Clicker in the Microsoft Store) Contact: via the <a href="support.html">support page</a> or <a href="https://github.com/monomp4/mono-clicker/issues">GitHub Issues</a></p>
+<h2>Changes</h2>
+<p>If data processing changes (for example through new features), we will update this policy before releasing that version.</p>
+</main>
+<footer>© 2026 Monoo · Mono Clicker · No cookies, analytics or trackers on this site.</footer>
+</body>
+</html>
